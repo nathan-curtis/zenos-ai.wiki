@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>ZenOS‑AI Wiki</h1>
 <p>Welcome to the ZenOS‑AI wiki. This is the living guide to Friday’s modular AI home‑automation core—how it’s organized, how to run it, and how to extend it without summoning chaos gremlins.</p>
 <blockquote>
 <p><strong>TL;DR</strong>: Home Assistant–native, modular, personality‑driven automations with a flexible “Monastery” of tools, kata summaries, and CRUD‑friendly storage.</p>
